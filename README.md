@@ -44,6 +44,8 @@
 
 在网络分流工具(例如Clash)中使用[MaxMind](https://www.maxmind.com/en/home)的`GeoLite2-Country`对中国IP的匹配不是很友好，实际使用中出现不少问题。
 
+另外，想看自己的出口 IP 归哪里、能不能用 Claude 和 ChatGPT，可以用我做的 [IP 检测](https://tech.nodeuno.com/ip-check)。
+
 此项目，在MaxMind数据库的基础上，加入了`china_ip_list`、`纯真CN`和`Clang.CN`的数据。ipv6使用`Clang.cn`的数据，使得对中国IP匹配得更为友好。
 
 由于构建mmdb，后者覆盖前者的特性，ip列表的插入顺序如下：
